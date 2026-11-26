@@ -1,0 +1,251 @@
+Sale_ID,Sale_Date,City,Product_Category,Customer_Type,Payment_Mode,Unit_Price,Quantity,Discount_Percent,Time_In_Store_Min,Customer_Age,Profit_INR,Revenue_INR,Profit_Margin_Pct,Profit_Status,Age_Group,Sale_Month
+S1173,2026-05-09,Delhi,Groceries,Regular,Card,140,3,30,15,33,666.63,294.0,226.74,Healthy,Adult (30-44),2026-05
+S1245,2024-12-09,Delhi,Groceries,New,UPI,170,5,0,22,39,1012.34,850.0,119.1,Star,Adult (30-44),2024-12
+S1006,2025-03-09,Jaipur,Groceries,Regular,UPI,90,1,30,33,50,256.88,63.0,407.75,At Risk,Senior (45+),2025-03
+S1112,2026-07-23,Bengaluru,Electronics,Member,Card,23275,2,30,26,18,806.46,32585.0,2.47,Healthy,Young (18-29),2026-07
+S1092,2025-08-06,Pune,Clothing,Member,Wallet,835,2,0,33,36,179.61,1670.0,10.76,At Risk,Adult (30-44),2025-08
+S1016,2025-04-04,Delhi,Groceries,New,UPI,265,1,0,13,35,40.0,265.0,15.09,At Risk,Adult (30-44),2025-04
+S1013,2024-12-14,Delhi,Electronics,Member,Card,5850,2,5,19,42,563.67,11115.0,5.07,Healthy,Adult (30-44),2024-12
+S1169,2025-09-06,Mumbai,Groceries,Regular,Cash,355,2,5,29,41,439.37,674.5,65.14,At Risk,Adult (30-44),2025-09
+S1188,2025-07-02,Mumbai,Clothing,Member,Cash,1165,4,0,49,42,1229.68,4660.0,26.39,Star,Adult (30-44),2025-07
+S1008,2025-07-23,Delhi,Groceries,Regular,Card,70,4,0,11,36,529.17,280.0,188.99,Healthy,Adult (30-44),2025-07
+S1029,2025-01-14,Bengaluru,Home_Decor,Member,UPI,1595,1,5,17,51,533.4,1515.25,35.2,Healthy,Senior (45+),2025-01
+S1010,2026-06-17,Delhi,Electronics,Member,UPI,14765,5,5,38,18,1272.64,70133.75,1.81,Star,Young (18-29),2026-06
+S1027,2025-08-09,Delhi,Clothing,Regular,Card,915,2,0,35,34,579.19,1830.0,31.65,Healthy,Adult (30-44),2025-08
+S1097,2025-06-16,Mumbai,Home_Decor,Regular,Card,2200,5,20,18,30,713.31,8800.0,8.11,Healthy,Adult (30-44),2025-06
+S1203,2026-09-29,Bengaluru,Groceries,Member,UPI,380,5,0,31,37,1403.92,1900.0,73.89,Star,Adult (30-44),2026-09
+S1077,2025-05-09,Mumbai,Home_Decor,Regular,Card,335,6,25,5,24,513.69,1507.5,34.08,Healthy,Young (18-29),2025-05
+S1221,2026-07-05,Jaipur,Groceries,Member,UPI,395,2,20,29,32,591.8,632.0,93.64,Healthy,Adult (30-44),2026-07
+S1224,2025-05-14,Jaipur,Groceries,New,Card,75,3,5,21,18,531.87,213.75,248.83,Healthy,Young (18-29),2025-05
+S1179,2025-02-10,Pune,Clothing,Regular,Card,990,3,0,42,40,827.81,2970.0,27.87,Healthy,Adult (30-44),2025-02
+S1244,2026-04-09,Mumbai,Clothing,Member,UPI,480,5,20,30,34,1292.59,1920.0,67.32,Star,Adult (30-44),2026-04
+S1041,2025-07-23,Delhi,Home_Decor,Regular,Cash,465,3,15,20,24,768.45,1185.75,64.81,Healthy,Young (18-29),2025-07
+S1231,2026-01-17,Bengaluru,Groceries,Member,UPI,90,5,20,40,27,934.17,360.0,259.49,Healthy,Young (18-29),2026-01
+S1167,2025-11-18,Bengaluru,Home_Decor,Member,UPI,665,6,0,28,60,1025.41,3990.0,25.7,Star,Senior (45+),2025-11
+S1193,2025-11-09,Mumbai,Home_Decor,New,UPI,505,3,0,23,35,459.98,1515.0,30.36,At Risk,Adult (30-44),2025-11
+S1015,2024-12-10,Pune,Home_Decor,Regular,Card,385,2,10,35,50,1049.49,693.0,151.44,Star,Senior (45+),2024-12
+S1217,2025-12-28,Mumbai,Groceries,New,Card,100,2,20,40,21,976.35,160.0,610.22,Healthy,Young (18-29),2025-12
+S1126,2026-11-03,Mumbai,Groceries,Regular,Card,85,2,20,36,35,859.71,136.0,632.14,Healthy,Adult (30-44),2026-11
+S1147,2026-10-17,Bengaluru,Groceries,New,UPI,90,5,0,27,62,772.37,450.0,171.64,Healthy,Senior (45+),2026-10
+S1034,2025-12-13,Pune,Clothing,Regular,UPI,305,6,5,40,33,1381.11,1738.5,79.44,Star,Adult (30-44),2025-12
+S1020,2025-11-30,Jaipur,Clothing,Regular,Card,1420,2,5,35,34,1083.59,2698.0,40.16,Star,Adult (30-44),2025-11
+S1190,2026-04-09,Delhi,Electronics,Regular,UPI,7550,3,15,20,52,765.33,19252.5,3.98,Healthy,Senior (45+),2026-04
+S1187,2026-09-30,Delhi,Electronics,Member,UPI,15400,2,15,27,40,427.93,26180.0,1.63,At Risk,Adult (30-44),2026-09
+S1064,2025-04-01,Mumbai,Electronics,New,UPI,1930,3,20,38,31,913.41,4632.0,19.72,Healthy,Adult (30-44),2025-04
+S1216,2025-08-28,Mumbai,Groceries,Regular,Card,265,4,10,47,40,1410.84,954.0,147.89,Star,Adult (30-44),2025-08
+S1056,2025-11-10,Mumbai,Groceries,Member,Card,75,3,0,32,41,708.53,225.0,314.9,Healthy,Adult (30-44),2025-11
+S1026,2026-07-18,Delhi,Home_Decor,Member,Cash,1375,1,30,34,31,388.8,962.5,40.39,At Risk,Adult (30-44),2026-07
+S1085,2026-07-28,Pune,Groceries,Regular,UPI,170,1,10,29,42,643.73,153.0,420.74,Healthy,Adult (30-44),2026-07
+S1171,2025-12-14,Pune,Electronics,New,Card,13305,4,0,34,30,1293.3,53220.0,2.43,Star,Adult (30-44),2025-12
+S1154,2025-12-22,Jaipur,Home_Decor,Regular,Cash,890,3,30,38,35,965.5,1869.0,51.66,Healthy,Adult (30-44),2025-12
+S1014,2025-12-04,Delhi,Home_Decor,Regular,UPI,2310,1,25,44,57,778.68,1732.5,44.95,Healthy,Senior (45+),2025-12
+S1098,2026-09-03,Bengaluru,Clothing,Member,Cash,520,3,0,38,18,609.25,1560.0,39.05,Healthy,Young (18-29),2026-09
+S1096,2025-04-16,Pune,Groceries,Regular,UPI,135,4,0,32,33,590.81,540.0,109.41,Healthy,Adult (30-44),2025-04
+S1201,2026-03-19,Pune,Home_Decor,Regular,UPI,1805,3,10,45,27,1038.53,4873.5,21.31,Star,Young (18-29),2026-03
+S1121,2025-09-15,Pune,Clothing,Member,Cash,1075,4,20,5,37,887.2,3440.0,25.79,Healthy,Adult (30-44),2025-09
+S1191,2026-05-28,Delhi,Groceries,Regular,UPI,105,3,15,9,40,510.67,267.75,190.73,Healthy,Adult (30-44),2026-05
+S1211,2026-03-31,Delhi,Groceries,Member,Wallet,285,2,0,11,41,696.32,570.0,122.16,Healthy,Adult (30-44),2026-03
+S1079,2025-05-26,Bengaluru,Groceries,Member,UPI,160,4,25,27,49,902.13,480.0,187.94,Healthy,Senior (45+),2025-05
+S1023,2026-01-02,Delhi,Home_Decor,Regular,Cash,1680,2,5,35,43,1012.71,3192.0,31.73,Star,Adult (30-44),2026-01
+S1101,2025-06-08,Bengaluru,Electronics,Regular,UPI,8250,4,0,33,29,1198.18,33000.0,3.63,Star,Young (18-29),2025-06
+S1102,2025-11-18,Mumbai,Groceries,Regular,UPI,225,2,10,49,36,1084.31,405.0,267.73,Star,Adult (30-44),2025-11
+S1119,2026-05-04,Delhi,Groceries,Regular,UPI,260,4,10,29,35,968.12,936.0,103.43,Healthy,Adult (30-44),2026-05
+S1141,2025-01-31,Bengaluru,Clothing,Regular,Card,2200,2,0,27,40,412.77,4400.0,9.38,At Risk,Adult (30-44),2025-01
+S1004,2026-10-17,Jaipur,Clothing,Member,Cash,1645,2,20,10,37,392.22,2632.0,14.9,At Risk,Adult (30-44),2026-10
+S1048,2025-12-21,Pune,Groceries,Regular,Cash,380,2,0,19,37,292.42,760.0,38.48,At Risk,Adult (30-44),2025-12
+S1058,2026-06-11,Mumbai,Groceries,Regular,UPI,300,2,5,42,34,958.03,570.0,168.08,Healthy,Adult (30-44),2026-06
+S1025,2026-01-16,Delhi,Clothing,New,UPI,755,4,5,45,18,1710.62,2869.0,59.62,Star,Young (18-29),2026-01
+S1133,2025-07-01,Jaipur,Electronics,New,UPI,4830,4,10,43,51,915.96,17388.0,5.27,Healthy,Senior (45+),2025-07
+S1022,2025-06-07,Jaipur,Groceries,Regular,UPI,295,3,10,51,25,1240.18,796.5,155.7,Star,Young (18-29),2025-06
+S1162,2025-07-24,Mumbai,Groceries,New,Card,170,4,0,11,45,928.71,680.0,136.57,Healthy,Senior (45+),2025-07
+S1209,2025-12-11,Delhi,Groceries,New,UPI,195,2,0,27,25,795.83,390.0,204.06,Healthy,Young (18-29),2025-12
+S1108,2026-05-22,Jaipur,Electronics,Regular,UPI,8205,2,0,29,37,638.55,16410.0,3.89,Healthy,Adult (30-44),2026-05
+S1040,2026-01-12,Bengaluru,Clothing,Regular,Card,965,5,10,21,35,613.39,4342.5,14.13,Healthy,Adult (30-44),2026-01
+S1009,2026-05-17,Bengaluru,Groceries,New,Card,170,3,15,19,40,509.0,433.5,117.42,Healthy,Adult (30-44),2026-05
+S1223,2025-02-08,Delhi,Clothing,Member,UPI,510,3,5,21,29,564.21,1453.5,38.82,Healthy,Young (18-29),2025-02
+S1236,2024-11-27,Bengaluru,Groceries,New,Cash,60,1,20,24,48,405.93,48.0,845.69,At Risk,Senior (45+),2024-11
+S1036,2026-05-04,Delhi,Groceries,Regular,Card,90,3,10,35,29,840.8,243.0,346.01,Healthy,Young (18-29),2026-05
+S1076,2026-09-05,Mumbai,Home_Decor,New,Card,1735,2,25,51,21,980.07,2602.5,37.66,Healthy,Young (18-29),2026-09
+S1186,2026-03-17,Pune,Groceries,Regular,Card,235,4,15,21,47,788.43,799.0,98.68,Healthy,Senior (45+),2026-03
+S1204,2025-01-11,Delhi,Electronics,Regular,Cash,6500,4,25,26,28,1199.13,19500.0,6.15,Star,Young (18-29),2025-01
+S1150,2025-10-04,Bengaluru,Clothing,Regular,UPI,1685,2,10,28,26,828.05,3033.0,27.3,Healthy,Young (18-29),2025-10
+S1073,2025-02-20,Mumbai,Groceries,New,UPI,270,2,15,29,18,651.03,459.0,141.84,Healthy,Young (18-29),2025-02
+S1061,2025-04-04,Mumbai,Home_Decor,Member,Card,1805,3,10,24,30,914.7,4873.5,18.77,Healthy,Adult (30-44),2025-04
+S1242,2024-12-13,Mumbai,Groceries,New,UPI,65,3,0,5,41,437.91,195.0,224.57,At Risk,Adult (30-44),2024-12
+S1214,2026-06-03,Mumbai,Electronics,New,Card,20880,4,25,38,45,1228.75,62640.0,1.96,Star,Senior (45+),2026-06
+S1104,2025-09-20,Mumbai,Electronics,Regular,UPI,7685,4,0,26,36,1777.94,30740.0,5.78,Star,Adult (30-44),2025-09
+S1122,2026-10-17,Bengaluru,Home_Decor,Member,UPI,435,2,25,27,28,389.66,652.5,59.72,At Risk,Young (18-29),2026-10
+S1226,2026-10-04,Delhi,Groceries,Member,Wallet,160,5,30,21,51,463.18,560.0,82.71,At Risk,Senior (45+),2026-10
+S1168,2026-06-01,Delhi,Clothing,New,Cash,2260,2,5,25,40,806.21,4294.0,18.78,Healthy,Adult (30-44),2026-06
+S1035,2026-01-06,Delhi,Electronics,Regular,UPI,7135,1,0,9,44,218.63,7135.0,3.06,At Risk,Adult (30-44),2026-01
+S1083,2025-08-30,Delhi,Electronics,Regular,Cash,4830,5,25,27,30,1604.21,18112.5,8.86,Star,Adult (30-44),2025-08
+S1028,2025-03-16,Mumbai,Electronics,Regular,Cash,2410,3,0,24,35,1011.53,7230.0,13.99,Star,Adult (30-44),2025-03
+S1230,2026-11-03,Bengaluru,Clothing,New,UPI,345,3,5,9,35,626.12,983.25,63.68,Healthy,Adult (30-44),2026-11
+S1194,2026-08-15,Mumbai,Clothing,Member,Wallet,978,4,5,18,56,802.9,3716.4,21.6,Healthy,Senior (45+),2026-08
+S1001,2026-04-21,Delhi,Home_Decor,Regular,Card,1660,3,0,36,50,630.53,4980.0,12.66,Healthy,Senior (45+),2026-04
+S1068,2026-11-07,Mumbai,Groceries,New,Card,335,1,5,26,24,40.0,318.25,12.57,At Risk,Young (18-29),2026-11
+S1053,2025-04-07,Bengaluru,Groceries,New,Card,255,2,10,27,53,435.32,459.0,94.84,At Risk,Senior (45+),2025-04
+S1238,2026-11-25,Bengaluru,Clothing,Regular,Card,1420,4,15,28,18,1156.18,4828.0,23.95,Star,Young (18-29),2026-11
+S1212,2026-08-07,Delhi,Home_Decor,Member,Card,1005,2,30,30,26,582.99,1407.0,41.43,Healthy,Young (18-29),2026-08
+S1124,2025-01-30,Delhi,Groceries,Member,Cash,105,4,0,33,32,772.74,420.0,183.99,Healthy,Adult (30-44),2025-01
+S1235,2025-10-15,Jaipur,Clothing,Regular,UPI,870,2,10,44,38,458.08,1566.0,29.25,At Risk,Adult (30-44),2025-10
+S1047,2025-01-13,Mumbai,Clothing,Regular,Wallet,2040,5,5,42,24,1431.2,9690.0,14.77,Star,Young (18-29),2025-01
+S1050,2025-02-03,Bengaluru,Home_Decor,Regular,UPI,705,5,5,37,43,759.09,3348.75,22.67,Healthy,Adult (30-44),2025-02
+S1049,2025-07-16,Mumbai,Clothing,Regular,UPI,1130,4,15,35,54,1314.33,3842.0,34.21,Star,Senior (45+),2025-07
+S1164,2026-08-03,Delhi,Electronics,Member,Cash,11920,1,10,12,44,375.1,10728.0,3.5,At Risk,Adult (30-44),2026-08
+S1019,2025-06-09,Delhi,Clothing,Regular,UPI,775,3,10,27,29,1065.99,2092.5,50.94,Star,Young (18-29),2025-06
+S1182,2025-03-11,Pune,Groceries,Member,UPI,105,1,0,33,48,407.62,105.0,388.21,At Risk,Senior (45+),2025-03
+S1202,2026-10-03,Jaipur,Home_Decor,Regular,Card,950,1,5,27,47,926.29,902.5,102.64,Healthy,Senior (45+),2026-10
+S1103,2025-03-15,Delhi,Groceries,New,Card,105,3,0,30,25,865.76,315.0,274.84,Healthy,Young (18-29),2025-03
+S1206,2025-06-26,Pune,Groceries,New,UPI,360,2,5,41,18,919.53,684.0,134.43,Healthy,Young (18-29),2025-06
+S1066,2025-03-28,Mumbai,Clothing,New,Card,1315,2,20,22,36,972.77,2104.0,46.23,Healthy,Adult (30-44),2025-03
+S1123,2026-11-13,Mumbai,Groceries,Regular,Card,280,5,0,25,37,1007.37,1400.0,71.96,Star,Adult (30-44),2026-11
+S1109,2025-03-26,Jaipur,Clothing,Regular,Cash,1015,8,0,9,32,749.56,8120.0,9.23,Healthy,Adult (30-44),2025-03
+S1158,2026-05-13,Delhi,Groceries,New,UPI,185,2,0,26,47,607.1,370.0,164.08,Healthy,Senior (45+),2026-05
+S1219,2026-07-25,Pune,Groceries,New,Card,70,1,0,37,19,711.47,70.0,1016.39,Healthy,Young (18-29),2026-07
+S1181,2025-05-15,Delhi,Clothing,Regular,Card,360,2,0,27,50,827.12,720.0,114.88,Healthy,Senior (45+),2025-05
+S1128,2026-06-22,Bengaluru,Clothing,New,Cash,1510,3,5,18,41,640.47,4303.5,14.88,Healthy,Adult (30-44),2026-06
+S1152,2026-02-05,Mumbai,Home_Decor,Regular,Card,3080,3,10,29,34,610.41,8316.0,7.34,Healthy,Adult (30-44),2026-02
+S1070,2025-12-24,Bengaluru,Groceries,Regular,UPI,235,1,15,17,45,727.26,199.75,364.09,Healthy,Senior (45+),2025-12
+S1213,2025-12-04,Mumbai,Groceries,New,Wallet,85,5,10,27,44,737.66,382.5,192.85,Healthy,Adult (30-44),2025-12
+S1086,2025-06-14,Mumbai,Clothing,Regular,UPI,475,2,25,18,37,1044.21,712.5,146.56,Star,Adult (30-44),2025-06
+S1094,2024-12-24,Mumbai,Electronics,Member,Card,14270,5,25,18,21,1101.7,53512.5,2.06,Star,Young (18-29),2024-12
+S1038,2025-06-11,Bengaluru,Clothing,Member,UPI,730,3,10,34,50,753.09,1971.0,38.21,Healthy,Senior (45+),2025-06
+S1149,2025-01-18,Mumbai,Clothing,Regular,UPI,1610,4,5,5,44,301.53,6118.0,4.93,At Risk,Adult (30-44),2025-01
+S1240,2025-01-25,Delhi,Clothing,Regular,UPI,1320,4,5,29,21,1008.99,5016.0,20.12,Star,Young (18-29),2025-01
+S1021,2025-06-25,Delhi,Electronics,Regular,UPI,11095,2,0,33,43,858.94,22190.0,3.87,Healthy,Adult (30-44),2025-06
+S1139,2025-02-26,Mumbai,Groceries,Member,Card,235,4,5,33,24,1503.33,893.0,168.35,Star,Young (18-29),2025-02
+S1060,2026-11-18,Mumbai,Clothing,Regular,Wallet,2155,2,0,18,35,732.58,4310.0,17.0,Healthy,Adult (30-44),2026-11
+S1127,2026-10-03,Mumbai,Groceries,Regular,Card,120,3,10,30,53,187.86,324.0,57.98,At Risk,Senior (45+),2026-10
+S1143,2026-08-09,Pune,Electronics,Member,Card,2970,3,10,30,34,998.7,8019.0,12.45,Healthy,Adult (30-44),2026-08
+S1024,2026-03-11,Delhi,Clothing,New,UPI,375,8,5,26,30,1162.94,2850.0,40.8,Star,Adult (30-44),2026-03
+S1107,2025-06-14,Mumbai,Groceries,New,UPI,330,4,10,25,55,351.33,1188.0,29.57,At Risk,Senior (45+),2025-06
+S1199,2024-12-30,Bengaluru,Home_Decor,Member,UPI,990,1,0,37,54,661.76,990.0,66.84,Healthy,Senior (45+),2024-12
+S1172,2026-03-27,Mumbai,Groceries,Regular,Card,75,3,5,27,29,627.56,213.75,293.6,Healthy,Young (18-29),2026-03
+S1232,2025-07-30,Jaipur,Groceries,Member,Cash,100,3,0,28,49,1095.46,300.0,365.15,Star,Senior (45+),2025-07
+S1138,2026-02-27,Pune,Clothing,Regular,Card,1225,2,5,35,47,817.59,2327.5,35.13,Healthy,Senior (45+),2026-02
+S1113,2025-08-02,Pune,Electronics,Regular,Card,27395,1,5,18,18,574.23,26025.25,2.21,Healthy,Young (18-29),2025-08
+S1051,2025-11-11,Bengaluru,Electronics,Regular,Card,1865,2,10,11,35,793.23,3357.0,23.63,Healthy,Adult (30-44),2025-11
+S1065,2025-01-12,Delhi,Clothing,New,UPI,2420,3,10,14,28,751.51,6534.0,11.5,Healthy,Young (18-29),2025-01
+S1059,2025-07-06,Bengaluru,Groceries,Regular,UPI,240,2,0,16,40,468.9,480.0,97.69,At Risk,Adult (30-44),2025-07
+S1084,2026-10-09,Mumbai,Clothing,New,UPI,570,3,0,32,42,1097.13,1710.0,64.16,Star,Adult (30-44),2026-10
+S1081,2025-11-30,Mumbai,Groceries,Regular,Cash,250,3,10,24,34,569.79,675.0,84.41,Healthy,Adult (30-44),2025-11
+S1183,2026-03-17,Jaipur,Groceries,Regular,Cash,95,4,20,27,31,558.44,304.0,183.7,Healthy,Adult (30-44),2026-03
+S1248,2026-09-28,Mumbai,Clothing,Regular,UPI,635,2,10,10,53,411.26,1143.0,35.98,At Risk,Senior (45+),2026-09
+S1159,2025-03-10,Mumbai,Home_Decor,New,Card,320,4,15,33,57,927.84,1088.0,85.28,Healthy,Senior (45+),2025-03
+S1136,2025-11-26,Jaipur,Clothing,New,UPI,435,3,0,18,36,593.38,1305.0,45.47,Healthy,Adult (30-44),2025-11
+S1095,2026-04-15,Delhi,Electronics,Regular,UPI,6500,3,10,38,22,502.8,17550.0,2.86,Healthy,Young (18-29),2026-04
+S1246,2025-03-16,Bengaluru,Clothing,New,Cash,330,2,10,13,20,503.83,594.0,84.82,Healthy,Young (18-29),2025-03
+S1165,2026-03-26,Delhi,Electronics,New,UPI,3645,2,10,44,50,911.5,6561.0,13.89,Healthy,Senior (45+),2026-03
+S1161,2024-12-27,Delhi,Clothing,Member,UPI,1775,4,0,41,27,1329.43,7100.0,18.72,Star,Young (18-29),2024-12
+S1075,2026-07-16,Delhi,Clothing,Regular,Card,395,3,10,41,32,962.17,1066.5,90.22,Healthy,Adult (30-44),2026-07
+S1222,2026-01-24,Delhi,Groceries,Member,UPI,290,2,0,29,33,612.44,580.0,105.59,Healthy,Adult (30-44),2026-01
+S1189,2026-05-22,Delhi,Groceries,Regular,Card,335,2,0,16,18,636.14,670.0,94.95,Healthy,Young (18-29),2026-05
+S1237,2026-09-18,Delhi,Clothing,Regular,Card,978,3,5,38,42,1531.55,2787.3,54.95,Star,Adult (30-44),2026-09
+S1210,2026-05-29,Mumbai,Groceries,Regular,Cash,205,2,10,25,36,780.86,369.0,211.62,Healthy,Adult (30-44),2026-05
+S1144,2026-06-05,Mumbai,Groceries,Member,UPI,135,4,5,18,29,1007.12,513.0,196.32,Star,Young (18-29),2026-06
+S1063,2025-04-26,Delhi,Electronics,Regular,UPI,14410,5,5,35,20,1092.74,68447.5,1.6,Star,Young (18-29),2025-04
+S1174,2025-12-15,Mumbai,Clothing,New,Cash,545,1,25,40,38,869.99,408.75,212.84,Healthy,Adult (30-44),2025-12
+S1089,2026-07-28,Delhi,Clothing,Regular,Cash,335,1,10,29,33,618.74,301.5,205.22,Healthy,Adult (30-44),2026-07
+S1044,2025-09-05,Delhi,Electronics,Member,UPI,2490,1,20,10,36,596.06,1992.0,29.92,Healthy,Adult (30-44),2025-09
+S1117,2025-07-04,Delhi,Clothing,New,Card,1915,4,15,17,35,570.35,6511.0,8.76,Healthy,Adult (30-44),2025-07
+S1030,2025-11-16,Delhi,Clothing,Regular,Cash,1515,2,10,21,40,623.88,2727.0,22.88,Healthy,Adult (30-44),2025-11
+S1142,2025-06-07,Bengaluru,Groceries,New,Card,170,3,5,35,35,635.72,484.5,131.21,Healthy,Adult (30-44),2025-06
+S1017,2026-09-05,Delhi,Electronics,Regular,Wallet,4215,3,15,26,24,746.96,10748.25,6.95,Healthy,Young (18-29),2026-09
+S1120,2025-05-28,Delhi,Electronics,New,Cash,4135,4,15,36,32,1281.27,14059.0,9.11,Star,Adult (30-44),2025-05
+S1160,2026-07-01,Delhi,Groceries,Regular,Cash,170,3,10,26,36,670.52,459.0,146.08,Healthy,Adult (30-44),2026-07
+S1243,2026-10-24,Delhi,Electronics,Regular,Card,4760,6,10,41,24,1916.11,25704.0,7.45,Star,Young (18-29),2026-10
+S1205,2026-04-06,Delhi,Clothing,New,UPI,700,3,10,20,44,1069.62,1890.0,56.59,Star,Adult (30-44),2026-04
+S1239,2026-06-18,Pune,Electronics,Regular,Wallet,12810,7,10,41,31,1761.66,80703.0,2.18,Star,Adult (30-44),2026-06
+S1111,2025-05-08,Delhi,Groceries,Regular,UPI,165,7,0,29,29,1314.78,1155.0,113.83,Star,Young (18-29),2025-05
+S1241,2026-04-09,Bengaluru,Groceries,New,UPI,125,3,15,33,46,439.79,318.75,137.97,At Risk,Senior (45+),2026-04
+S1091,2025-07-25,Mumbai,Groceries,New,Cash,105,5,20,33,33,1042.89,420.0,248.31,Star,Adult (30-44),2025-07
+S1225,2026-02-24,Bengaluru,Groceries,New,UPI,340,2,10,16,21,448.44,612.0,73.27,At Risk,Young (18-29),2026-02
+S1156,2026-08-04,Mumbai,Clothing,Regular,Cash,2235,3,20,45,50,1032.12,5364.0,19.24,Star,Senior (45+),2026-08
+S1125,2026-05-09,Mumbai,Electronics,Regular,Cash,1790,2,30,47,43,824.64,2506.0,32.91,Healthy,Adult (30-44),2026-05
+S1140,2026-03-11,Delhi,Clothing,New,Cash,1455,4,15,34,37,1135.53,4947.0,22.95,Star,Adult (30-44),2026-03
+S1080,2024-12-24,Mumbai,Groceries,New,UPI,375,3,0,38,44,835.57,1125.0,74.27,Healthy,Adult (30-44),2024-12
+S1012,2025-09-11,Pune,Home_Decor,Regular,UPI,2285,3,0,5,42,166.39,6855.0,2.43,At Risk,Adult (30-44),2025-09
+S1093,2025-12-19,Mumbai,Groceries,Regular,Cash,145,3,10,29,29,584.88,391.5,149.39,Healthy,Young (18-29),2025-12
+S1055,2025-06-10,Pune,Electronics,New,UPI,6410,5,15,24,30,1237.32,27242.5,4.54,Star,Adult (30-44),2025-06
+S1151,2025-11-03,Mumbai,Groceries,Member,UPI,205,5,20,21,39,998.99,820.0,121.83,Healthy,Adult (30-44),2025-11
+S1157,2026-03-14,Mumbai,Clothing,Regular,Card,550,4,15,28,30,1017.96,1870.0,54.44,Star,Adult (30-44),2026-03
+S1185,2026-03-04,Jaipur,Electronics,New,Card,1835,5,25,34,58,1262.65,6881.25,18.35,Star,Senior (45+),2026-03
+S1042,2026-06-12,Pune,Groceries,New,UPI,260,3,20,40,34,1083.36,624.0,173.62,Star,Adult (30-44),2026-06
+S1062,2026-07-27,Jaipur,Groceries,New,UPI,120,2,0,19,40,795.82,240.0,331.59,Healthy,Adult (30-44),2026-07
+S1137,2026-11-08,Delhi,Groceries,Member,Card,190,3,25,31,36,551.16,427.5,128.93,Healthy,Adult (30-44),2026-11
+S1163,2026-07-30,Mumbai,Home_Decor,Member,Cash,3340,2,0,17,32,374.61,6680.0,5.61,At Risk,Adult (30-44),2026-07
+S1043,2025-02-04,Pune,Electronics,Regular,Wallet,16020,3,20,55,35,1091.3,38448.0,2.84,Star,Adult (30-44),2025-02
+S1110,2026-11-21,Delhi,Groceries,New,Cash,80,3,15,17,35,693.28,204.0,339.84,Healthy,Adult (30-44),2026-11
+S1207,2026-10-05,Mumbai,Groceries,New,UPI,105,1,0,29,43,265.07,105.0,252.45,At Risk,Adult (30-44),2026-10
+S1198,2026-09-23,Bengaluru,Electronics,Regular,Card,4125,3,25,59,48,1212.0,9281.25,13.06,Star,Senior (45+),2026-09
+S1195,2026-02-15,Bengaluru,Groceries,Member,Cash,90,2,0,29,49,840.89,180.0,467.16,Healthy,Senior (45+),2026-02
+S1037,2026-05-09,Mumbai,Home_Decor,Regular,UPI,1680,2,10,19,33,379.64,3024.0,12.55,At Risk,Adult (30-44),2026-05
+S1007,2025-03-25,Jaipur,Groceries,New,Cash,370,1,5,43,37,452.6,351.5,128.76,At Risk,Adult (30-44),2025-03
+S1208,2025-09-02,Pune,Electronics,Regular,UPI,21470,4,5,32,33,1318.67,81586.0,1.62,Star,Adult (30-44),2025-09
+S1067,2026-03-07,Mumbai,Clothing,Regular,Card,1850,5,0,26,35,1182.12,9250.0,12.78,Star,Adult (30-44),2026-03
+S1146,2026-01-01,Bengaluru,Groceries,Regular,Wallet,85,3,10,35,32,455.69,229.5,198.56,At Risk,Adult (30-44),2026-01
+S1099,2026-06-20,Pune,Groceries,New,UPI,320,5,10,32,40,1053.89,1440.0,73.19,Star,Adult (30-44),2026-06
+S1078,2026-08-09,Mumbai,Clothing,Regular,Cash,1515,4,5,36,18,1364.11,5757.0,23.69,Star,Young (18-29),2026-08
+S1249,2026-08-07,Pune,Groceries,Regular,UPI,120,3,10,36,43,1073.02,324.0,331.18,Star,Adult (30-44),2026-08
+S1031,2026-04-02,Delhi,Electronics,Member,UPI,2525,2,10,35,26,908.6,4545.0,19.99,Healthy,Young (18-29),2026-04
+S1135,2025-04-22,Delhi,Groceries,New,UPI,335,4,20,25,37,763.33,1072.0,71.21,Healthy,Adult (30-44),2025-04
+S1054,2025-01-02,Delhi,Electronics,Member,UPI,11825,3,30,35,26,1192.94,24832.5,4.8,Star,Young (18-29),2025-01
+S1178,2025-02-10,Mumbai,Electronics,Regular,Cash,9220,5,10,56,36,1696.99,41490.0,4.09,Star,Adult (30-44),2025-02
+S1192,2026-06-24,Bengaluru,Clothing,Regular,UPI,2055,4,10,21,49,865.88,7398.0,11.7,Healthy,Senior (45+),2026-06
+S1090,2026-10-19,Delhi,Home_Decor,New,Cash,3275,3,0,28,34,893.63,9825.0,9.1,Healthy,Adult (30-44),2026-10
+S1114,2024-12-08,Delhi,Electronics,Regular,Wallet,10935,2,20,39,37,1065.38,17496.0,6.09,Star,Adult (30-44),2024-12
+S1074,2025-08-13,Mumbai,Electronics,Member,Card,4680,5,20,33,44,863.53,18720.0,4.61,Healthy,Adult (30-44),2025-08
+S1228,2026-10-24,Bengaluru,Electronics,New,Cash,13130,2,25,35,18,697.25,19695.0,3.54,Healthy,Young (18-29),2026-10
+S1033,2025-09-19,Delhi,Home_Decor,Member,Card,415,2,5,13,33,505.78,788.5,64.14,Healthy,Adult (30-44),2025-09
+S1196,2025-05-02,Mumbai,Home_Decor,New,UPI,2095,1,10,30,24,333.01,1885.5,17.66,At Risk,Young (18-29),2025-05
+S1057,2026-10-25,Delhi,Home_Decor,New,UPI,1985,2,25,31,45,961.49,2977.5,32.29,Healthy,Senior (45+),2026-10
+S1002,2026-08-08,Pune,Groceries,Regular,Card,75,3,15,22,29,843.99,191.25,441.3,Healthy,Young (18-29),2026-08
+S1148,2026-10-29,Mumbai,Home_Decor,Member,Cash,440,5,10,18,28,1453.65,1980.0,73.42,Star,Young (18-29),2026-10
+S1155,2025-02-15,Delhi,Clothing,Regular,Wallet,620,4,5,16,22,775.08,2356.0,32.9,Healthy,Young (18-29),2025-02
+S1247,2025-12-07,Delhi,Electronics,Member,Card,1520,4,0,28,44,1227.36,6080.0,20.19,Star,Adult (30-44),2025-12
+S1215,2026-10-02,Delhi,Electronics,Regular,UPI,2855,4,0,41,55,1164.71,11420.0,10.2,Star,Senior (45+),2026-10
+S1046,2026-11-01,Bengaluru,Clothing,Regular,UPI,2410,4,15,50,32,1701.21,8194.0,20.76,Star,Adult (30-44),2026-11
+S1220,2025-02-27,Delhi,Electronics,Regular,UPI,3230,3,10,24,27,957.12,8721.0,10.97,Healthy,Young (18-29),2025-02
+S1018,2025-11-12,Delhi,Groceries,Regular,Cash,385,5,5,24,54,985.64,1828.75,53.9,Healthy,Senior (45+),2025-11
+S1129,2025-08-25,Delhi,Groceries,Member,UPI,100,4,15,46,53,1306.59,340.0,384.29,Star,Senior (45+),2025-08
+S1082,2026-10-04,Mumbai,Groceries,New,UPI,325,4,15,6,32,480.74,1105.0,43.51,At Risk,Adult (30-44),2026-10
+S1072,2026-06-18,Jaipur,Groceries,New,Wallet,335,4,15,28,55,659.82,1139.0,57.93,Healthy,Senior (45+),2026-06
+S1003,2024-12-29,Mumbai,Groceries,New,UPI,80,3,15,20,32,849.77,204.0,416.55,Healthy,Adult (30-44),2024-12
+S1069,2026-09-05,Mumbai,Home_Decor,New,UPI,855,3,10,28,44,906.27,2308.5,39.26,Healthy,Adult (30-44),2026-09
+S1250,2025-01-31,Delhi,Groceries,Member,UPI,90,3,15,28,31,941.33,229.5,410.17,Healthy,Adult (30-44),2025-01
+S1131,2026-03-10,Pune,Home_Decor,Regular,UPI,260,3,25,24,32,607.88,585.0,103.91,Healthy,Adult (30-44),2026-03
+S1100,2025-09-08,Jaipur,Electronics,Regular,Card,10220,1,0,27,51,679.27,10220.0,6.65,Healthy,Senior (45+),2025-09
+S1115,2026-07-03,Mumbai,Groceries,Regular,UPI,145,3,20,10,29,354.77,348.0,101.95,At Risk,Young (18-29),2026-07
+S1177,2025-06-09,Mumbai,Electronics,New,Card,5910,5,0,41,29,1401.55,29550.0,4.74,Star,Young (18-29),2025-06
+S1200,2026-11-12,Bengaluru,Groceries,Regular,Card,260,1,20,41,41,795.54,208.0,382.47,Healthy,Adult (30-44),2026-11
+S1005,2026-09-23,Bengaluru,Groceries,Regular,Cash,265,2,15,25,18,427.31,450.5,94.85,At Risk,Young (18-29),2026-09
+S1153,2025-04-17,Jaipur,Groceries,New,UPI,125,2,10,38,34,821.11,225.0,364.94,Healthy,Adult (30-44),2025-04
+S1088,2026-02-07,Mumbai,Groceries,New,Card,80,4,15,35,40,764.73,272.0,281.15,Healthy,Adult (30-44),2026-02
+S1118,2026-04-19,Mumbai,Clothing,New,Cash,595,4,10,11,28,790.28,2142.0,36.89,Healthy,Young (18-29),2026-04
+S1045,2026-01-10,Mumbai,Groceries,New,Card,140,1,5,28,18,1323.03,133.0,994.76,Star,Young (18-29),2026-01
+S1130,2025-08-21,Mumbai,Home_Decor,Member,Wallet,1795,2,25,27,36,451.35,2692.5,16.76,At Risk,Adult (30-44),2025-08
+S1116,2026-01-23,Jaipur,Groceries,Member,Wallet,250,6,0,35,39,888.98,1500.0,59.27,Healthy,Adult (30-44),2026-01
+S1175,2026-05-31,Bengaluru,Home_Decor,Regular,Card,845,2,5,41,27,909.74,1605.5,56.66,Healthy,Young (18-29),2026-05
+S1166,2025-07-05,Mumbai,Groceries,Regular,UPI,220,7,10,14,43,857.71,1386.0,61.88,Healthy,Adult (30-44),2025-07
+S1134,2025-10-02,Delhi,Clothing,New,Cash,1515,6,30,27,36,1064.6,6363.0,16.73,Star,Adult (30-44),2025-10
+S1184,2026-11-05,Jaipur,Groceries,Regular,UPI,265,3,10,15,31,805.3,715.5,112.55,Healthy,Adult (30-44),2026-11
+S1032,2026-08-11,Delhi,Clothing,Regular,Card,885,4,20,37,38,1167.79,2832.0,41.24,Star,Adult (30-44),2026-08
+S1233,2025-01-13,Mumbai,Groceries,Regular,Card,110,4,5,28,28,508.37,418.0,121.62,Healthy,Young (18-29),2025-01
+S1011,2026-08-13,Delhi,Home_Decor,Regular,UPI,655,1,30,30,54,820.94,458.5,179.05,Healthy,Senior (45+),2026-08
+S1218,2025-03-12,Delhi,Clothing,New,UPI,380,2,0,27,27,760.57,760.0,100.08,Healthy,Young (18-29),2025-03
+S1106,2026-01-06,Jaipur,Groceries,New,UPI,80,3,10,12,43,841.4,216.0,389.54,Healthy,Adult (30-44),2026-01
+S1052,2026-02-11,Delhi,Groceries,Member,UPI,310,4,5,42,51,931.43,1178.0,79.07,Healthy,Senior (45+),2026-02
+S1132,2025-05-14,Pune,Groceries,Regular,UPI,170,5,5,43,48,1436.55,807.5,177.9,Star,Senior (45+),2025-05
+S1105,2025-12-10,Delhi,Groceries,New,UPI,65,4,0,33,37,996.99,260.0,383.46,Healthy,Adult (30-44),2025-12
+S1170,2025-06-30,Mumbai,Electronics,Regular,UPI,3220,2,10,23,23,236.54,5796.0,4.08,At Risk,Young (18-29),2025-06
+S1197,2025-05-28,Pune,Electronics,Regular,Card,15335,3,15,26,43,770.75,39104.25,1.97,Healthy,Adult (30-44),2025-05
+S1145,2026-04-20,Delhi,Clothing,Member,UPI,495,1,5,29,34,40.0,470.25,8.51,At Risk,Adult (30-44),2026-04
+S1229,2026-03-30,Delhi,Clothing,Regular,Wallet,1010,5,5,19,39,667.0,4797.5,13.9,Healthy,Adult (30-44),2026-03
+S1039,2025-10-06,Jaipur,Clothing,Regular,UPI,725,4,0,37,18,1094.33,2900.0,37.74,Star,Young (18-29),2025-10
+S1227,2026-10-13,Delhi,Electronics,Regular,Card,4960,3,15,34,35,907.85,12648.0,7.18,Healthy,Adult (30-44),2026-10
+S1234,2026-02-11,Bengaluru,Groceries,Regular,UPI,250,4,25,20,25,682.84,750.0,91.05,Healthy,Young (18-29),2026-02
+S1176,2025-10-16,Mumbai,Groceries,Regular,Wallet,125,3,10,5,38,544.69,337.5,161.39,Healthy,Adult (30-44),2025-10
+S1087,2025-05-09,Bengaluru,Home_Decor,Member,Card,1915,3,5,27,29,768.96,5457.75,14.09,Healthy,Young (18-29),2025-05
+S1180,2026-01-14,Mumbai,Groceries,Regular,UPI,80,2,15,33,31,1291.46,136.0,949.6,Star,Adult (30-44),2026-01
+S1071,2026-09-19,Delhi,Groceries,New,UPI,210,2,30,28,32,471.81,294.0,160.48,At Risk,Adult (30-44),2026-09

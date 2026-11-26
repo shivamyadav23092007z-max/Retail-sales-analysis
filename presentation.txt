@@ -1,0 +1,388 @@
+## Slide 1
+
+PROJECT PRESENTATION
+
+Retail Sales Profit Analysis
+
+Retail Store Sales Analysis (Indian cities, amounts in ₹)
+
+Data Analyst Training Project
+B.Tech / BCA, First Year
+
+Student Details
+
+Field
+Fill in your details
+Name
+Shivam Yadav
+Admission No
+2026B01010487
+Email ID
+shivam.26b01010487@abes.ac.in
+Branch / Section
+CSE / 13
+GitHub Link
+https://github.com/shivamyadav23092007z-max/Retail-sales-analysis.git
+Date
+24-11-2026
+
+## Slide 2
+
+Introduction
+
+2
+
+Data Analyst Training Project
+
+1
+
+My Domain
+
+Retail store sales. My data has 250 sales from five Indian cities: Delhi, Mumbai, Bengaluru, Pune and Jaipur, with amounts in rupees.
+
+2
+
+Why I Chose It
+
+Shops and stores are part of everyday life, and I wanted to understand why some sales earn a lot of profit while others earn very little.
+
+3
+
+Who Uses the Results
+
+The store manager or regional sales manager of a retail chain, who decides about discounts, staff effort and which products to push.
+
+## Slide 3
+
+Problem Statement
+
+3
+
+Data Analyst Training Project
+
+Business Problem
+
+A retail chain sells groceries, clothing, electronics and home decor in five cities. Profit per sale varies a lot, from ₹40 to ₹1,916, and the manager does not know what causes this.
+My analysis will help the manager decide where to push bigger purchases, whether discounts are worth giving, and which sales need attention.
+
+Stakeholder
+
+The store / regional sales manager of the retail chain.
+
+Why It Matters
+
+Higher profit per sale, less money lost on weak sales, and smarter use of discounts.
+
+## Slide 4
+
+The Four Questions
+
+4
+
+Data Analyst Training Project
+
+Q1
+
+What does the profit look like overall?
+Columns used: Profit_INR
+
+Q2
+
+Do Quantity and Time_In_Store_Min affect profit?
+Columns used: Quantity, Time_In_Store_Min, Profit_INR
+
+Q3
+
+Does profit differ by city, category, customer type and payment mode?
+Columns used: City, Product_Category, Customer_Type, Payment_Mode
+
+Q4
+
+Which sales need attention? (At Risk = profit below ₹500)
+Columns used: Profit_INR, Profit_Status
+
+## Slide 5
+
+Dataset Overview
+
+5
+
+Data Analyst Training Project
+
+255
+
+Rows
+
+12
+
+Columns
+
+1
+
+Outcome column
+
+File: retail_data.csv
+Source: synthetic data created with an AI tool
+
+Column
+Type
+Meaning
+Sale_ID
+ID
+Unique number of each sale
+Sale_Date
+Date
+Date of the sale (YYYY-MM-DD)
+City, Product_Category
+Category
+City of the store; type of product sold
+Customer_Type, Payment_Mode
+Category
+Regular / New / Member; UPI, Card, Cash or Wallet
+Unit_Price, Quantity
+Number
+Price of one item (₹); number of items bought
+Discount_Percent, Time_In_Store_Min, Customer_Age
+Number
+Discount given; minutes in store; age of customer
+Profit_INR
+Number
+Outcome: profit earned on the sale (₹)
+
+## Slide 6
+
+Data Quality Issues and Cleaning
+
+6
+
+Data Analyst Training Project
+
+Column
+Problem found
+How many
+How I fixed it, and why
+Sale_ID (all columns)
+Duplicate rows
+5
+Removed the repeated rows, because they would count the same sale twice
+Payment_Mode, Unit_Price, Time_In_Store_Min, Customer_Age
+Missing values
+20 (6 / 5 / 4 / 5)
+Filled with median (price: by category) or most common value (payment), because few were missing
+City
+Inconsistent text
+7
+Removed extra spaces and used Title Case, so each city has one spelling
+Discount_Percent
+Impossible values
+2
+Values -15 and 135 set to missing and filled with the category median, because a discount must be 0 to 100
+
+Rows before cleaning: 255     Rows after cleaning: 250
+
+## Slide 7
+
+New Columns Created
+
+7
+
+Data Analyst Training Project
+
+New column
+How it is calculated
+Why it is useful
+Revenue_INR
+Unit_Price × Quantity × (1 − Discount_Percent / 100)
+Shows sale size; supports Q2 and Q4
+Profit_Margin_Pct
+Profit_INR ÷ Revenue_INR × 100
+Compares profit of big and small sales
+Profit_Status
+At Risk (below ₹500), Healthy (₹500 to ₹1000), Star (above ₹1000)
+Finds sales needing attention; answers Q4
+Age_Group
+Customer_Age binned into Young (18-29), Adult (30-44), Senior (45+)
+Checks profit across age groups; supports Q3
+Sale_Month
+Month taken from Sale_Date
+Shows profit trend over months; supports Q1
+
+## Slide 8
+
+Question 1: What does the profit look like overall?
+
+8
+
+Data Analyst Training Project
+
+What the Chart Shows
+
+X-axis: profit per sale (₹). Y-axis: number of sales. Most sales sit in the middle, with a short tail to the right.
+
+Finding
+
+Average profit is ₹829 (median ₹806). Half of the sales earn between ₹591 and ₹1,037.
+
+## Slide 9
+
+Question 2: Do Quantity and Time in Store affect profit?
+
+9
+
+Data Analyst Training Project
+
+What the Chart Shows
+
+Each dot is one sale. The red line goes upward in both charts, so more items and longer visits mean more profit.
+
+Finding
+
+Yes. Correlation with profit: Quantity 0.51, Time in Store 0.48. Profit rises from ₹536 (1 item) to ₹1,086 (5 items).
+
+## Slide 10
+
+Question 3: Does profit differ by the category columns?
+
+10
+
+Data Analyst Training Project
+
+What the Chart Shows
+
+Bars show average profit (₹) in each group. The red dashed line is the overall average of ₹829.
+
+Finding
+
+Category differs most: Electronics ₹1,001 vs Home Decor ₹727. Payment mode barely matters (₹786 to ₹855).
+
+## Slide 11
+
+Question 4: Which sales are At Risk (profit below ₹500)?
+
+11
+
+Data Analyst Training Project
+
+What the Chart Shows
+
+Left: number of sales in each status. Right: share of sales that are At Risk for each quantity.
+
+Finding
+
+41 of 250 sales (16.4%) are At Risk. 44% of 1-item sales are At Risk, against 3.4% of 5-item sales.
+
+## Slide 12
+
+Key Findings and Recommendations
+
+12
+
+Data Analyst Training Project
+
+₹829
+
+Average profit per sale; half of sales earn ₹591 to ₹1,037
+
+0.51
+
+Correlation of Quantity with profit (Time in Store: 0.48)
+
+16.4%
+
+of sales (41 of 250) are At Risk, with profit below ₹500
+
+Recommendations for the Manager
+
+•  Push bigger baskets with bundles and add-ons, because profit rises with quantity
+•  Keep customers longer and review deep discounts, because discount has no effect on profit (0.02)
+•  Focus on Electronics and fix Home Decor / Groceries, where At Risk sales are about 22%
+
+## Slide 13
+
+Tools and Workflow
+
+13
+
+Data Analyst Training Project
+
+Raw Data
+
+Step 1
+
+CSV file in data/raw
+
+Inspect
+
+Step 2
+
+255 rows, types, blanks, duplicates
+
+Clean
+
+Step 3
+
+Fixed the problems found
+
+Transform
+
+Step 4
+
+5 new columns
+
+Analyse
+
+Step 5
+
+Tables and charts
+
+Insights
+
+Step 6
+
+Findings and recommendations
+
+Tools Used
+
+Python, pandas, NumPy, Matplotlib, Seaborn, Jupyter Notebook, VS Code, GitHub
+
+## Slide 14
+
+Challenges and Learnings
+
+14
+
+Data Analyst Training Project
+
+Challenges I Faced
+
+•  The city names had different spellings (jaipur, MUMBAI, ' Pune'); I fixed them with strip() and title()
+•  Two discounts were impossible (-15 and 135); I filled them with the category median
+•  Choosing how to fill missing values took longer than I expected
+
+What I Learnt
+
+•  I can now use groupby, fillna, pd.cut and seaborn charts
+•  In retail, bigger baskets and longer visits matter more than discounts
+•  Next time I would test more columns and try a simple prediction model
+
+## Slide 15
+
+Thank You
+
+Project Links
+
+•  GitHub repository: Add your repository link here
+•  Dataset: synthetic, created with an AI tool
+
+I declare that the cleaning, analysis, charts and insights in this project are my own work. Only the dataset was created with an AI tool.
+
+Presented By
+
+Field
+Fill in your details
+Name
+Shivam Yadav
+Admission No
+2026B01010487
+Email ID
+shivam.26b01010487@abes.ac.in

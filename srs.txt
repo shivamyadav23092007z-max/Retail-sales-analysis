@@ -1,0 +1,254 @@
+# Software Requirements Specification (SRS)
+
+**Project Title:** Retail Sales and Profit Analysis
+
+**Domain:** Retail Sales Analysis (Multi-City Store Sales)
+
+Data Analyst Training Project, B.Tech / BCA First Year
+
+## Student Details
+
+| Field | Fill in your details |
+| --- | --- |
+| Name | Shivam Yadav |
+| Admission No | 2026b01010487 |
+| Email ID | shivam.26b01010487@abes.ac.in |
+| Branch / Section | CSE / 13 |
+| GitHub Link | [https://github.com/shivamyadav23092007z-max/Retail-sales-analysis.git] |
+| Date | 24-11-2026 |
+
+# 1. Introduction
+
+## 1.1 Purpose
+
+This document describes what the Retail Sales and Profit Analysis project must do, which data it uses, and how its work is organised and checked. It is written for the course faculty who evaluate the project, and for any manager or reader who wants to understand how the findings were produced.
+
+## 1.2 Project Scope
+
+**In scope**
+
+- Loading and inspecting the retail sales dataset (retail_data.csv)
+
+- Cleaning the data: duplicates, missing values, inconsistent city names and impossible discount values
+
+- Creating new columns such as Revenue_INR, Profit_Margin_Percent, Sale_Year_Month and Discount_Band
+
+- Answering four business questions about profit with tables and charts
+
+- Writing insights and recommendations for the retail manager
+
+**Out of scope**
+
+- Predicting future sales or profit, machine learning, live or real-time data, and building a website or app
+
+## 1.3 Definitions
+
+| Term | Meaning |
+| --- | --- |
+| SRS | Software Requirements Specification |
+| CSV | Comma-separated values file |
+| EDA | Exploratory data analysis |
+| INR | Indian rupee, the currency used for prices and profit |
+| UPI | Unified Payments Interface, a mobile payment method used in India |
+| Profit_INR | Profit earned on one sale, in rupees (the outcome column) |
+| Discount_Percent | Percentage reduction given to the customer on the unit price |
+| Customer_Type | Whether the buyer is a New, Regular or Member customer of the store |
+| Profit margin | Profit as a percentage of the revenue of the sale |
+
+## 1.4 References
+
+- Sample project: ABES_DA_Student_Performance_Project
+
+- Training notebooks, Day 1 to Day 5
+
+- pandas documentation (pandas.pydata.org)
+
+- Matplotlib and Seaborn documentation (matplotlib.org, seaborn.pydata.org)
+
+# 2. Overall Description
+
+## 2.1 Business Problem
+
+A retail chain sells groceries, clothing, electronics and home decor through stores in five cities: Delhi, Mumbai, Bengaluru, Pune and Jaipur. Sales are recorded for every transaction, but the manager cannot easily tell where the profit really comes from. It is not clear which city, product category or type of customer earns the most, or whether giving discounts helps or hurts profit. This analysis will help the manager decide where to focus stock and marketing, and how much discount to offer.
+
+## 2.2 Objectives
+
+The project answers these four questions:
+
+- Which city earns the highest total and average profit?
+
+- Which product category earns the highest total and average profit per sale?
+
+- Which customer type (New, Regular or Member) contributes the most profit?
+
+- How does the discount given affect the profit earned on a sale?
+
+## 2.3 Intended Users
+
+| User | What they need from this project |
+| --- | --- |
+| Retail store manager | To know which cities earn the most profit and where sales are weak |
+| Category / merchandising manager | To know which product categories bring the most profit and deserve more stock |
+| Marketing manager | To know which customer types are most valuable and whether discounts are worth giving |
+
+## 2.4 Tools and Environment
+
+| Tool | Version | Used for |
+| --- | --- | --- |
+| Python | 3.12 | Programming language |
+| pandas | 3.0 | Loading, cleaning and grouping data |
+| NumPy | 2.5 | Calculations on numeric columns |
+| Matplotlib / Seaborn | 3.11 / 0.13 | Charts |
+| Jupyter Notebook / VS Code | Latest | Writing and running the notebook |
+| GitHub | Not applicable | Storing and sharing the project |
+
+## 2.5 Assumptions and Constraints
+
+- The dataset is synthetic and was created with an AI tool, so it does not describe a real company.
+
+- The dataset has 255 rows (about 250 after removing duplicates), so the results show patterns in this data only.
+
+- Valid ranges used for cleaning: Discount_Percent from 0 to 100, Customer_Age 18 years or more, Quantity at least 1 and Unit_Price above 0.
+
+- Profit_INR is taken as the final profit of each sale; the dataset has no cost columns, so profit cannot be recalculated.
+
+- Sale_Date covers November 2024 to November 2026, but only a few rows fall in 2024, so yearly trends are treated with care.
+
+# 3. Data Requirements
+
+## 3.1 Dataset Description
+
+| Item | Value |
+| --- | --- |
+| File name | retail_data.csv |
+| Location | data/raw |
+| Number of rows | 255 |
+| Number of columns | 12 |
+| Outcome column | Profit_INR (profit earned on each sale, in rupees) |
+| Source | Synthetic data created with an AI tool |
+
+## 3.2 Data Dictionary
+
+List every column of your dataset. Add rows as needed.
+
+| Column | Type | Valid values or range | Meaning |
+| --- | --- | --- | --- |
+| Sale_ID | ID | Unique, format S + 4 digits | Identifier of each sale |
+| Sale_Date | Date | YYYY-MM-DD, Nov 2024 to Nov 2026 | Date on which the sale was made |
+| City | Category | Delhi, Mumbai, Bengaluru, Pune, Jaipur | City of the store where the sale happened |
+| Product_Category | Category | Groceries, Clothing, Electronics, Home_Decor | Type of product sold |
+| Customer_Type | Category | New, Regular, Member | Kind of customer who bought |
+| Payment_Mode | Category | UPI, Card, Cash, Wallet | How the customer paid |
+| Unit_Price | Number | 60 to 27,395 (INR) | Price of one unit before discount |
+| Quantity | Number | 1 to 8 | Number of units bought |
+| Discount_Percent | Number | 0 to 100 (valid data: 0 to 30) | Discount given on the unit price, in percent |
+| Time_In_Store_Min | Number | 5 to 59 (minutes) | Time the customer spent in the store |
+| Customer_Age | Number | 18 to 62 (years) | Age of the customer |
+| Profit_INR | Number | 40 to 1,916.11 (INR) | Outcome: profit earned on the sale |
+
+## 3.3 Data Quality Issues
+
+Write the problems you found in your first-look notebook.
+
+| Column | Problem found | How many | How it will be fixed, and why |
+| --- | --- | --- | --- |
+| Sale_ID / all columns | Duplicate rows | 5 | Remove them, because the same sale would be counted twice and inflate profit |
+| Payment_Mode | Missing values | 6 | Fill with 'Unknown', because the payment mode is a category and cannot be guessed from other columns |
+| Unit_Price | Missing values | 5 | Fill with the median price of the same Product_Category, because prices differ hugely between categories |
+| Time_In_Store_Min | Missing values | 4 | Fill with the median, because it is not affected by extreme values |
+| Customer_Age | Missing values | 5 | Fill with the median, because it is not affected by extreme values |
+| City | Inconsistent text (spelling, case, extra spaces) | 7 | Remove spaces and make the case the same (for example 'MUMBAI' and 'jaipur' become 'Mumbai' and 'Jaipur'), so each city is counted once |
+| Discount_Percent | Impossible values (-15 and 135) | 2 | Remove these rows, because a discount cannot be below 0 or above 100 percent and the true value is unknown |
+
+# 4. Functional Requirements
+
+Functional requirements say **what** the project must do. Keep the IDs and requirement names. Write the details for your own dataset.
+
+| ID | Requirement | Details for my project |
+| --- | --- | --- |
+| FR-1 | Load the dataset | Read retail_data.csv from data/raw into a pandas DataFrame using pd.read_csv() |
+| FR-2 | Inspect the data | Check the shape (255 rows, 12 columns), data types, missing values, duplicate rows and the spelling of each category column |
+| FR-3 | Clean the data | Remove duplicates, fill the missing values in Payment_Mode, Unit_Price, Time_In_Store_Min and Customer_Age, standardise City names, and remove rows with impossible Discount_Percent |
+| FR-4 | Create new columns | Revenue_INR = Unit_Price x Quantity x (1 - Discount_Percent / 100); Profit_Margin_Percent = Profit_INR / Revenue_INR x 100; Sale_Year_Month taken from Sale_Date; Discount_Band (No discount, 1-10%, 11-20%, 21-30%) made from Discount_Percent |
+| FR-5 | Answer the four questions | Q1: group by City and find total and average Profit_INR. Q2: group by Product_Category and find total and average Profit_INR. Q3: group by Customer_Type and compare total profit, average profit and number of sales. Q4: group by Discount_Band and compare average Profit_INR |
+| FR-6 | Visualise the results | Bar chart of total profit by city (Q1); bar chart of total and average profit by category (Q2); bar chart of profit by customer type (Q3); bar or line chart of average profit by discount band (Q4); optional line chart of monthly profit. At least four charts |
+| FR-7 | Save the outputs | Cleaned file saved as retail_data_cleaned.csv in data/processed; every chart saved as a PNG image in the images folder |
+
+# 5. Non-Functional Requirements
+
+Non-functional requirements say **how well** the project must work.
+
+| ID | Requirement | How my project meets it |
+| --- | --- | --- |
+| NFR-1 | Reproducible | The notebook runs from top to bottom without errors, using the raw CSV in data/raw |
+| NFR-2 | Readable | Every step has a short markdown explanation; column and variable names are meaningful |
+| NFR-3 | Accurate | Numbers in the README and the slides match the notebook output |
+| NFR-4 | Well organised | Raw data, cleaned data, notebooks, images and documents are kept in their own folders |
+| NFR-5 | No personal data | The dataset has no names, phone numbers or e-mail addresses; it holds only a sale ID and customer age |
+
+# 6. Project Workflow
+
+Describe the flow of your project in one line per step.
+
+| Step | Stage | What happens in my project |
+| --- | --- | --- |
+| 1 | Raw data | retail_data.csv is stored unchanged in data/raw |
+| 2 | Inspect | Size, data types, blanks, duplicates and category spellings are checked |
+| 3 | Clean | The seven problems listed in section 3.3 are fixed |
+| 4 | Transform | Revenue_INR, Profit_Margin_Percent, Sale_Year_Month and Discount_Band are created |
+| 5 | Analyse | Tables and charts answer the four questions about city, category, customer type and discount |
+| 6 | Insights | Findings and recommendations are written in the README and the presentation |
+
+**Project folder structure**
+
+retail-sales-analysis/
+├── data/
+│   ├── raw/          original CSV file
+│   └── processed/    cleaned CSV file
+├── notebooks/        analysis notebook
+├── images/           charts
+├── documents 
+└── README.md
+
+# 7. Deliverables and Timeline
+
+| Deliverable | Where it is | Completed after |
+| --- | --- | --- |
+| Raw dataset | data/raw | Day 3 |
+| First-look notebook | notebooks | Day 3 |
+| Analysis notebook | notebooks | Day 4 and Day 5 |
+| Cleaned dataset | data/processed | Day 5 |
+| At least four charts | images | Day 5 |
+| README with findings | Main folder | Day 5 |
+| GitHub repository | [Add your GitHub repository link here] | Day 5 |
+| SRS document (this file) | Submitted separately | 24-11-2026 |
+| Project presentation | Submitted separately | Day 5 |
+
+# 8. Acceptance Criteria
+
+The project is complete when all of these are true:
+
+- ☐ The notebook runs from top to bottom without errors.
+
+- ☐ All data quality issues in section 3.3 are fixed and explained.
+
+- ☐ At least three new columns are created.
+
+- ☐ Each of the four questions is answered with a table or a chart.
+
+- ☐ At least four charts are saved in the images folder.
+
+- ☐ The README shows the business problem, questions, findings and charts.
+
+- ☐ The GitHub link opens without signing in.
+
+# 9. Declaration
+
+I declare that the cleaning, analysis, charts and insights in this project are my own work. Only the dataset was created with an AI tool.
+
+| Field | Fill in your details |
+| --- | --- |
+| Name | Shivam Yadav |
+| Admission No | 2026b01010487 |
+| Email ID | shivam.26b01010487@abes.ac.in |
+| Date | 24-11-2026 |
